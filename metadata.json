@@ -1,0 +1,6 @@
+{
+  "name": "Commit Quest",
+  "description": "A retro 16-bit pixel art developer RPG where you commute from home to the office, equip dev gear, and battle software bugs and the final release boss.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
